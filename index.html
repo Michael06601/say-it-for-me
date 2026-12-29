@@ -68,7 +68,7 @@ footer{background:var(--night);color:#d9c0c4;padding:34px 0;font-size:16px}foote
 <div>
 <h1>You know what you want to tell them. <em>You just can’t say it.</em></h1>
 <p>Give me their name and what’s on your mind. I’ll write it, voice it and turn it into a 30-second film made for one person.</p>
-<div class="row"><a class="btn" href="#order">Tell me their name</a><a class="btn alt" href="#watch">Watch a sample</a></div>
+<div class="row"><a class="btn" href="#order">Tell me their name</a><a class="btn alt" href="https://wa.me/2349133975826?text=Hello%2C%20I%20want%20a%20Say%20It%20For%20Me%20film." target="_blank" rel="noopener">Message me on WhatsApp</a></div>
 <p class="price0">₦7,000 until 31 January. You read the words before you pay.</p>
 </div>
 <video controls playsinline preload="none" poster="v/promo.jpg" src="v/promo.mp4" aria-label="Say It For Me, 30-second introduction"></video>
@@ -116,7 +116,7 @@ footer{background:var(--night);color:#d9c0c4;padding:34px 0;font-size:16px}foote
 
 <section id="order" style="background:#fbeedb"><div class="w">
 <h2>Tell me</h2>
-<p class="lead">Fill this in and I’ll put your order into one message. You then send it to me on TikTok. This page doesn’t save anything you type.</p>
+<p class="lead">Fill this in and I’ll put your order into one message. You then send it to me on WhatsApp. This page doesn’t save anything you type.</p>
 <form id="f">
 <label>What do you need?<select id="type"><option>Personal film</option><option>Business advert</option></select></label>
 <label><span id="l1">Their name</span><input id="to" required maxlength="60" autocomplete="off"></label>
@@ -129,15 +129,15 @@ footer{background:var(--night);color:#d9c0c4;padding:34px 0;font-size:16px}foote
 </form>
 <div id="out" tabindex="-1"><h3>Your order is ready to send</h3>
 <pre id="txt"></pre>
-<div class="row"><button class="btn" id="copy" type="button">Copy it and open TikTok</button></div>
+<div class="row"><button class="btn" id="copy" type="button">Send it on WhatsApp</button></div>
 <p id="msg" role="status"></p>
-<p style="color:var(--soft)">On TikTok, tap <b>Message</b> on <a href="https://www.tiktok.com/@heymiliki" target="_blank" rel="noopener"><b>@heymiliki</b></a>, paste your order and send. I’ll reply there with your words to read.</p></div>
+<p style="color:var(--soft)">WhatsApp opens with your order typed in. Press send, and I’ll reply with your words to read. No WhatsApp? Message <a href="https://www.tiktok.com/@heymiliki" target="_blank" rel="noopener"><b>@heymiliki</b></a> on TikTok.</p></div>
 </div></section>
 
 <section><div class="w">
 <h2>Good to know</h2><div style="margin-top:26px">
 <details><summary>Is the voice a real person?</summary><p>No. The voice is made by a computer, picked because it sounds warm. The words are written for your person, and the pictures are drawn by computer to match them.</p></details>
-<details><summary>When do I pay?</summary><p>After you have read the words and said yes to them. You pay by bank transfer, and I send the account details to you privately on TikTok. If anybody else sends you account details for this, it is not me.</p></details>
+<details><summary>When do I pay?</summary><p>After you have read the words and said yes to them. You pay by bank transfer, and I send the account details to you privately, from WhatsApp 0913 397 5826 or @heymiliki on TikTok. If they come from anywhere else, it is not me.</p></details>
 <details><summary>What if you’re late?</summary><p>If your film isn’t ready within 48 hours of your payment, you can ask for your money back.</p></details>
 <details><summary>What if I want something changed?</summary><p>One change is free. More changes are ₦2,000 each for a personal film and ₦5,000 each for an advert.</p></details>
 <details><summary>Who will see it?</summary><p>You and whoever you send it to. I don’t post your film anywhere unless you tell me I can.</p></details>
@@ -145,10 +145,10 @@ footer{background:var(--night);color:#d9c0c4;padding:34px 0;font-size:16px}foote
 <details><summary>I’m ordering an advert. Do I need approval?</summary><p>Adverts shown to the public in Nigeria, including on social media, may need approval from the regulator, ARCON, before they run. That is the business owner’s job. Everything your advert says about your product must be true.</p></details>
 </div></div></section>
 </main>
-<footer><div class="w"><p>Say It For Me, Lagos. Made by <a href="https://www.tiktok.com/@heymiliki" rel="noopener">@heymiliki</a> on TikTok and <a href="https://www.youtube.com/@toppeafterdark" rel="noopener">Τόππε</a> on YouTube.</p></div></footer>
+<footer><div class="w"><p>Say It For Me, Lagos. WhatsApp <a href="https://wa.me/2349133975826?text=Hello%2C%20I%20want%20a%20Say%20It%20For%20Me%20film." target="_blank" rel="noopener">0913 397 5826</a>. Made by <a href="https://www.tiktok.com/@heymiliki" rel="noopener">@heymiliki</a> on TikTok and <a href="https://www.youtube.com/@toppeafterdark" rel="noopener">Τόππε</a> on YouTube.</p></div></footer>
 <script>
 // To switch on more ways to order, put them here (e.g. WHATSAPP='2348000000000').
-const WHATSAPP='',EMAIL='',TIKTOK='https://www.tiktok.com/@heymiliki';
+const WHATSAPP='2349133975826',EMAIL='',TIKTOK='https://www.tiktok.com/@heymiliki';
 const $=i=>document.getElementById(i);
 function kind(){const b=$('type').value=='Business advert';$('l1').textContent=b?'Business name':'Their name';$('l2').textContent=b?'Your name':'Your name, as they know you';$('occ').style.display=b?'none':'';$('l3').textContent=b?'What do you sell, and what should people do?':'What do you want them to know?';$('h3').textContent=b?'Add your prices, area and the number customers should call.':'Add one true memory if you can. Write it anyhow.'}
 $('type').onchange=kind;
