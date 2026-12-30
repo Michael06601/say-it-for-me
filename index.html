@@ -59,7 +59,9 @@ summary{font:700 19px Georgia,serif;cursor:pointer}details p{margin-top:10px;col
 footer{background:var(--night);color:#d9c0c4;padding:34px 0;font-size:16px}footer a{color:var(--peach)}
 @media(min-width:800px){.hero{grid-template-columns:1.35fr 1fr}.steps{grid-template-columns:repeat(4,1fr)}.steps li{grid-template-columns:1fr;gap:8px;align-content:start}.prices{grid-template-columns:1fr 1fr}header{padding-bottom:84px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
-.addr{font-family:ui-monospace,Consolas,monospace;font-size:15px;line-height:1.5;word-break:break-all;background:rgba(0,0,0,.06);border-radius:10px;padding:12px 14px;user-select:all}#payways p{margin:12px 0}#payways .btn{margin:2px 0 6px}
+.addr{font-family:ui-monospace,Consolas,monospace;font-size:15px;line-height:1.5;word-break:break-all;background:#fbeedb;border-radius:10px;padding:12px 14px;margin:10px 0!important;user-select:all}
+#payways{margin-top:20px}#payways h4{font:700 20px Georgia,serif;margin:22px 0 4px}#payways p{margin:8px 0}#payways ol{padding-left:22px;margin:8px 0 4px}#payways li{margin:10px 0}#payways .btn{margin:2px 0 4px}
+.warn{border:2px solid var(--coral);border-radius:12px;padding:12px 14px}
 </style>
 </head>
 <body>
@@ -90,7 +92,7 @@ footer{background:var(--night);color:#d9c0c4;padding:34px 0;font-size:16px}foote
 <ol class="steps">
 <li><div><b>You tell me</b><span>Their name, your name, and what you want them to know. Rough words are fine.</span></div></li>
 <li><div><b>I write it</b><span>You get the words to read first. This part is free.</span></div></li>
-<li><div><b>You pay</b><span>In naira, in dollars by US bank transfer, or with crypto (USDC). Only when you like the words.</span></div></li>
+<li><div><b>You pay</b><span>In naira, in dollars by US bank transfer, or with crypto (USDC or SOL). Only when you like the words.</span></div></li>
 <li><div><b>They watch it</b><span>Your film is ready within 48 hours of payment. One change is free.</span></div></li>
 </ol></div></section>
 
@@ -112,13 +114,25 @@ footer{background:var(--night);color:#d9c0c4;padding:34px 0;font-size:16px}foote
 <ul><li>30-second advert for your product or service</li><li>Your logo, colours, prices and phone number</li><li>Words written to stop people scrolling</li><li>Male or female voice</li><li>One free change</li></ul>
 <a class="btn" href="#order" data-t="Business advert">Order a business advert</a></div>
 </div>
-<div class="card" id="payways" style="margin-top:18px"><h3>Three ways to pay</h3>
-<p><b>Crypto:</b> USDC on the Solana network. Send it to this address, only after we agree on the words.</p>
+<div class="card" id="payways"><h3>How to pay</h3>
+<p>Order first. Pay only after you have read the words and said yes. Then choose one of these.</p>
+<h4>1. Crypto: USDC or SOL</h4>
+<ol>
+<li>Open your wallet or exchange app and choose <b>USDC</b> or <b>SOL</b>. USDC is a digital dollar, so $5 is 5 USDC and $15 is 15 USDC. For SOL, send $5 or $15 worth at today’s price.</li>
+<li>Copy this address. It is the same one for both coins.
 <p class="addr" id="addr">2PZsuQo1iWr8MKUqbq4JQQ6DtmSnuaDYxrErMTt5w4dJ</p>
-<button type="button" class="btn" id="copy">Copy the address</button>
-<p><b>US bank transfer:</b> add $2 for the bank’s fee. I send you the account details on WhatsApp when you order.</p>
-<p><b>Naira bank transfer:</b> I send you the account details on WhatsApp when you order.</p>
-<small>Euro and pound prices are paid as the same value in dollars or USDC.</small></div>
+<button type="button" class="btn" id="copy">Copy the address</button></li>
+<li>When the app asks for the network, choose <b>Solana</b>. Some apps call it SOL or SPL.</li>
+<li>Before you send, check that the address starts with <b>2PZsuQ</b> and ends with <b>5w4dJ</b>.</li>
+<li>Send a screenshot to me on WhatsApp, and I start your film.</li>
+</ol>
+<p class="warn"><b>Only the Solana network.</b> Don’t use ERC20 (Ethereum), TRC20 (Tron) or BEP20 (BNB), and don’t send any other coin to this address. Money sent the wrong way can be lost, and I can’t get it back.</p>
+<h4>2. US dollars, by US bank transfer</h4>
+<p>Add $2 for the bank’s fee. I send you the account details on WhatsApp.</p>
+<h4>3. Naira, by bank transfer</h4>
+<p>I send you the account details on WhatsApp.</p>
+<p><small>Paying from Europe or the UK? The euro and pound prices show you about how much it is. You pay the dollar price with USDC, SOL or US bank transfer.</small></p>
+<p><small>I only ever message you from WhatsApp +234 913 397 5826. If someone else sends you payment details, it is not me.</small></p></div>
 </div></section>
 
 <section id="order" style="background:#fbeedb"><div class="w">
@@ -131,7 +145,7 @@ footer{background:var(--night);color:#d9c0c4;padding:34px 0;font-size:16px}foote
 <label id="occ">What is it for?<select id="for"><option>I’m sorry</option><option>Happy birthday</option><option>I miss you</option><option>I love you</option><option>Thank you</option><option>I’m proud of you</option><option>Something else</option></select></label>
 <label><span id="l3">What do you want them to know?</span><i id="h3">Add one true memory if you can. Write it anyhow.</i><textarea id="say" required maxlength="900"></textarea></label>
 <label>Voice<select id="voice"><option>Male voice</option><option>Female voice</option><option>You choose</option></select></label>
-<label>How will you pay?<select id="pay"><option>Crypto (USDC on Solana)</option><option>Naira (bank transfer)</option><option>US dollars (US bank transfer)</option><option>Not sure yet</option></select></label>
+<label>How will you pay?<select id="pay"><option>Crypto: USDC (Solana network)</option><option>Crypto: SOL (Solana network)</option><option>Naira (bank transfer)</option><option>US dollars (US bank transfer)</option><option>Not sure yet</option></select></label>
 <label>When do you need it?<i>Films take up to 48 hours after payment.</i><input id="when" maxlength="60" placeholder="For example: Saturday morning"></label>
 <button class="btn" type="submit">Make my message</button>
 </form>
@@ -145,8 +159,8 @@ footer{background:var(--night);color:#d9c0c4;padding:34px 0;font-size:16px}foote
 <section><div class="w">
 <h2>Good to know</h2><div style="margin-top:26px">
 <details><summary>Is the voice a real person?</summary><p>No. The voice is made by a computer, picked because it sounds warm. The words are written for your person, and the pictures are drawn by computer to match them.</p></details>
-<details><summary>When do I pay?</summary><p>After you have read the words and said yes to them. You can pay in naira, by US bank transfer or with USDC. Bank details come to you privately, only from WhatsApp +234 913 397 5826. If they come from anywhere else, it is not me.</p></details>
-<details><summary>How do I pay with crypto?</summary><p>You send USDC on the Solana network, from your own wallet or exchange app, to the address in the prices section. I use only that address. Use exactly that coin and that network, because crypto sent the wrong way can be lost. Send me a screenshot on WhatsApp when it is done. You cover the network fee. If I owe you a refund, I send the same amount of USDC back to you.</p></details>
+<details><summary>When do I pay?</summary><p>After you have read the words and said yes to them. You can pay in naira, by US bank transfer or with crypto (USDC or SOL). Bank details come to you privately, only from WhatsApp +234 913 397 5826. If they come from anywhere else, it is not me.</p></details>
+<details><summary>How do I pay with crypto?</summary><p>Send USDC or SOL on the Solana network to the address in <a href="#payways">How to pay</a>. The steps are there. You cover the network fee, which is usually less than one cent. If I owe you a refund, I send back the same amount in dollars, in USDC.</p></details>
 <details><summary>What if you’re late?</summary><p>If your film isn’t ready within 48 hours of your payment, you can ask for your money back.</p></details>
 <details><summary>What if I want something changed?</summary><p>One change is free. More changes are $2 or ₦2,000 each for a personal film, and $4 or ₦5,000 each for an advert.</p></details>
 <details><summary>Who will see it?</summary><p>You and whoever you send it to. I don’t post your film anywhere unless you tell me I can.</p></details>
