@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Say It For Me: 30-second films made for one person</title>
-<meta name="description" content="Tell me their name and what you want to say. I turn it into a 30-second animated film made only for them. ₦7,000.">
+<meta name="description" content="Tell me their name and what you want to say. I turn it into a 30-second animated film made only for them. ₦7,000 or $5.">
 <meta property="og:title" content="Say It For Me">
 <meta property="og:description" content="You know what you want to tell them. I turn it into a 30-second film with their name in it.">
 <meta property="og:image" content="https://michael06601.github.io/say-it-for-me/v/promo.jpg">
@@ -45,7 +45,7 @@ section{padding:68px 0}
 .dark{background:var(--night);color:var(--paper)}.dark .lead,.dark .vids span{color:#d9c0c4}
 .prices{display:grid;gap:20px;margin-top:30px}
 .card{border:2px solid var(--line);border-radius:22px;padding:26px;background:#fffdf8;display:flex;flex-direction:column}
-.card .n{font:700 44px/1.1 Georgia,serif;margin:8px 0 4px}.card small{color:var(--soft);font-size:16px}
+.card .n{font:700 44px/1.1 Georgia,serif;margin:8px 0 4px}.card .or{font-size:24px;color:var(--soft);white-space:nowrap}.card small{color:var(--soft);font-size:16px}
 .card ul{padding-left:20px;margin:16px 0 24px}.card li{margin:6px 0}.card .btn{margin-top:auto}
 form{display:grid;gap:18px;margin-top:28px;max-width:640px}
 label{font-weight:600;display:grid;gap:7px}label i{font-weight:400;font-style:normal;color:var(--soft);font-size:16px}
@@ -69,7 +69,7 @@ footer{background:var(--night);color:#d9c0c4;padding:34px 0;font-size:16px}foote
 <h1>You know what you want to tell them. <em>You just can’t say it.</em></h1>
 <p>Give me their name and what’s on your mind. I’ll write it, voice it and turn it into a 30-second film made for one person.</p>
 <div class="row"><a class="btn" href="#order">Tell me their name</a><a class="btn alt" href="https://wa.me/2349133975826?text=Hello%2C%20I%20want%20a%20Say%20It%20For%20Me%20film." target="_blank" rel="noopener">Message me on WhatsApp</a></div>
-<p class="price0">₦7,000 until 31 January. You read the words before you pay.</p>
+<p class="price0">$5 or ₦7,000 until 31 January. You read the words before you pay.</p>
 </div>
 <video controls playsinline preload="none" poster="v/promo.jpg" src="v/promo.mp4" aria-label="Say It For Me, 30-second introduction"></video>
 </div></div></header>
@@ -89,7 +89,7 @@ footer{background:var(--night);color:#d9c0c4;padding:34px 0;font-size:16px}foote
 <ol class="steps">
 <li><div><b>You tell me</b><span>Their name, your name, and what you want them to know. Rough words are fine.</span></div></li>
 <li><div><b>I write it</b><span>You get the words to read first. This part is free.</span></div></li>
-<li><div><b>You pay</b><span>By bank transfer, only when you like the words.</span></div></li>
+<li><div><b>You pay</b><span>In naira by bank transfer, or in dollars by crypto (USDT). Only when you like the words.</span></div></li>
 <li><div><b>They watch it</b><span>Your film is ready within 48 hours of payment. One change is free.</span></div></li>
 </ol></div></section>
 
@@ -104,14 +104,14 @@ footer{background:var(--night);color:#d9c0c4;padding:34px 0;font-size:16px}foote
 <section id="prices"><div class="w">
 <h2>Prices</h2>
 <div class="prices">
-<div class="card"><h3>For one person</h3><div class="n">₦7,000</div><small>Until 31 January 2027, then ₦10,000</small>
+<div class="card"><h3>For one person</h3><div class="n">$5 <span class="or">or ₦7,000</span></div><small>Until 31 January 2027, then $7 or ₦10,000</small>
 <ul><li>30-second film with their name in it</li><li>Words written for you</li><li>Male or female voice</li><li>One free change</li><li>Kept private unless you say I can post it</li></ul>
 <a class="btn" href="#order" data-t="Personal film">Order a personal film</a></div>
-<div class="card"><h3>For your business</h3><div class="n">₦20,000</div><small>Until 31 January 2027, then ₦35,000</small>
+<div class="card"><h3>For your business</h3><div class="n">$15 <span class="or">or ₦20,000</span></div><small>Until 31 January 2027, then $25 or ₦35,000</small>
 <ul><li>30-second advert for your product or service</li><li>Your logo, colours, prices and phone number</li><li>Words written to stop people scrolling</li><li>Male or female voice</li><li>One free change</li></ul>
 <a class="btn" href="#order" data-t="Business advert">Order a business advert</a></div>
 </div>
-<p class="lead" style="margin-bottom:0">Outside Nigeria? Order the same way and ask for the price in your own money.</p>
+<p class="lead" style="margin-bottom:0">Outside Nigeria? Order the same way and pay in dollars with USDT, a digital dollar. If you don’t use crypto, tell me your country and I’ll say if there is another way.</p>
 </div></section>
 
 <section id="order" style="background:#fbeedb"><div class="w">
@@ -124,6 +124,7 @@ footer{background:var(--night);color:#d9c0c4;padding:34px 0;font-size:16px}foote
 <label id="occ">What is it for?<select id="for"><option>I’m sorry</option><option>Happy birthday</option><option>I miss you</option><option>I love you</option><option>Thank you</option><option>I’m proud of you</option><option>Something else</option></select></label>
 <label><span id="l3">What do you want them to know?</span><i id="h3">Add one true memory if you can. Write it anyhow.</i><textarea id="say" required maxlength="900"></textarea></label>
 <label>Voice<select id="voice"><option>Male voice</option><option>Female voice</option><option>You choose</option></select></label>
+<label>How will you pay?<select id="pay"><option>US dollars (USDT)</option><option>Naira (bank transfer)</option><option>Not sure yet</option></select></label>
 <label>When do you need it?<i>Films take up to 48 hours after payment.</i><input id="when" maxlength="60" placeholder="For example: Saturday morning"></label>
 <button class="btn" type="submit">Make my message</button>
 </form>
@@ -131,37 +132,38 @@ footer{background:var(--night);color:#d9c0c4;padding:34px 0;font-size:16px}foote
 <pre id="txt"></pre>
 <div class="row"><button class="btn" id="copy" type="button">Send it on WhatsApp</button></div>
 <p id="msg" role="status"></p>
-<p style="color:var(--soft)">WhatsApp opens with your order typed in. Press send, and I’ll reply with your words to read. No WhatsApp? Message <a href="https://www.tiktok.com/@heymiliki" target="_blank" rel="noopener"><b>@heymiliki</b></a> on TikTok.</p></div>
+<p style="color:var(--soft)">WhatsApp opens with your order typed in. Press send, and I’ll reply with your words to read.</p></div>
 </div></section>
 
 <section><div class="w">
 <h2>Good to know</h2><div style="margin-top:26px">
 <details><summary>Is the voice a real person?</summary><p>No. The voice is made by a computer, picked because it sounds warm. The words are written for your person, and the pictures are drawn by computer to match them.</p></details>
-<details><summary>When do I pay?</summary><p>After you have read the words and said yes to them. You pay by bank transfer, and I send the account details to you privately, from WhatsApp 0913 397 5826 or @heymiliki on TikTok. If they come from anywhere else, it is not me.</p></details>
+<details><summary>When do I pay?</summary><p>After you have read the words and said yes to them. In Nigeria you pay by bank transfer. Outside Nigeria you pay in USDT. I send the payment details to you privately, only from WhatsApp +234 913 397 5826. If they come from anywhere else, it is not me.</p></details>
+<details><summary>How do I pay with crypto?</summary><p>You send USDT from your own wallet or exchange app. Ask me for the address and the network first, and use exactly that network, because crypto sent on the wrong one can be lost. You cover the network fee. If I owe you a refund, I send the same amount of USDT back to you.</p></details>
 <details><summary>What if you’re late?</summary><p>If your film isn’t ready within 48 hours of your payment, you can ask for your money back.</p></details>
-<details><summary>What if I want something changed?</summary><p>One change is free. More changes are ₦2,000 each for a personal film and ₦5,000 each for an advert.</p></details>
+<details><summary>What if I want something changed?</summary><p>One change is free. More changes are $2 or ₦2,000 each for a personal film, and $4 or ₦5,000 each for an advert.</p></details>
 <details><summary>Who will see it?</summary><p>You and whoever you send it to. I don’t post your film anywhere unless you tell me I can.</p></details>
 <details><summary>Is there anything you won’t make?</summary><p>Yes. No insults, threats, lies about real people, scams, pretending to be somebody else, or messages to anyone who has asked you to stop contacting them.</p></details>
 <details><summary>I’m ordering an advert. Do I need approval?</summary><p>Adverts shown to the public in Nigeria, including on social media, may need approval from the regulator, ARCON, before they run. That is the business owner’s job. Everything your advert says about your product must be true.</p></details>
 </div></div></section>
 </main>
-<footer><div class="w"><p>Say It For Me, Lagos. WhatsApp <a href="https://wa.me/2349133975826?text=Hello%2C%20I%20want%20a%20Say%20It%20For%20Me%20film." target="_blank" rel="noopener">0913 397 5826</a>. Made by <a href="https://www.tiktok.com/@heymiliki" rel="noopener">@heymiliki</a> on TikTok and <a href="https://www.youtube.com/@toppeafterdark" rel="noopener">Τόππε</a> on YouTube.</p></div></footer>
+<footer><div class="w"><p>Say It For Me, Lagos. WhatsApp <a href="https://wa.me/2349133975826?text=Hello%2C%20I%20want%20a%20Say%20It%20For%20Me%20film." target="_blank" rel="noopener">+234 913 397 5826</a>. Made by <a href="https://www.youtube.com/@sonderlights" rel="noopener">@sonderlights</a> on YouTube.</p></div></footer>
 <script>
 // To switch on more ways to order, put them here (e.g. WHATSAPP='2348000000000').
-const WHATSAPP='2349133975826',EMAIL='',TIKTOK='https://www.tiktok.com/@heymiliki';
+const WHATSAPP='2349133975826',EMAIL='';
 const $=i=>document.getElementById(i);
 function kind(){const b=$('type').value=='Business advert';$('l1').textContent=b?'Business name':'Their name';$('l2').textContent=b?'Your name':'Your name, as they know you';$('occ').style.display=b?'none':'';$('l3').textContent=b?'What do you sell, and what should people do?':'What do you want them to know?';$('h3').textContent=b?'Add your prices, area and the number customers should call.':'Add one true memory if you can. Write it anyhow.'}
 $('type').onchange=kind;
 document.querySelectorAll('[data-t]').forEach(a=>a.addEventListener('click',()=>{$('type').value=a.dataset.t;kind()}));
 document.querySelectorAll('video').forEach(v=>v.addEventListener('play',()=>document.querySelectorAll('video').forEach(o=>o!==v&&o.pause())));
 $('f').onsubmit=e=>{e.preventDefault();const b=$('type').value=='Business advert',v=i=>$(i).value.trim();
-$('txt').textContent=['SAY IT FOR ME ORDER',$('type').value,(b?'Business: ':'For: ')+v('to'),'From: '+v('from'),b?'':'Reason: '+$('for').value,(b?'About it: ':'What I want to say: ')+v('say'),'Voice: '+$('voice').value,v('when')?'Needed: '+v('when'):''].filter(Boolean).join('\n');
-$('out').style.display='block';$('copy').textContent=WHATSAPP?'Send it on WhatsApp':EMAIL?'Send it by email':'Copy it and open TikTok';$('msg').textContent='';$('out').focus();$('out').scrollIntoView({block:'center'})};
+$('txt').textContent=['SAY IT FOR ME ORDER',$('type').value,(b?'Business: ':'For: ')+v('to'),'From: '+v('from'),b?'':'Reason: '+$('for').value,(b?'About it: ':'What I want to say: ')+v('say'),'Voice: '+$('voice').value,'Payment: '+$('pay').value,v('when')?'Needed: '+v('when'):''].filter(Boolean).join('\n');
+$('out').style.display='block';$('copy').textContent=WHATSAPP?'Send it on WhatsApp':EMAIL?'Send it by email':'Copy it';$('msg').textContent='';$('out').focus();$('out').scrollIntoView({block:'center'})};
 $('copy').onclick=async()=>{const t=$('txt').textContent;
 if(WHATSAPP)return void window.open('https://wa.me/'+WHATSAPP+'?text='+encodeURIComponent(t));
 if(EMAIL)return void(location.href='mailto:'+EMAIL+'?subject='+encodeURIComponent('Say It For Me order')+'&body='+encodeURIComponent(t));
 let ok=false;try{await navigator.clipboard.writeText(t);ok=true}catch(e){const r=document.createRange();r.selectNodeContents($('txt'));const s=getSelection();s.removeAllRanges();s.addRange(r);try{ok=document.execCommand('copy')}catch(_){}}
-$('msg').textContent=ok?'Copied. Paste it in a message to @heymiliki.':'Please copy the text above by hand, then message @heymiliki.';if(ok)window.open(TIKTOK,'_blank','noopener')};
+$('msg').textContent=ok?'Copied.':'Please copy the text above by hand.'};
 kind();
 </script>
 </body></html>
