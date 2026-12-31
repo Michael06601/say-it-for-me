@@ -121,7 +121,7 @@ footer{background:var(--night);color:#d9c0c4;padding:34px 0;font-size:16px}foote
 <li>Open your wallet or exchange app and choose <b>USDC</b> or <b>SOL</b>. USDC is a digital dollar, so $5 is 5 USDC and $15 is 15 USDC. For SOL, send $5 or $15 worth at today’s price.</li>
 <li>Copy this address. It is the same one for both coins.
 <p class="addr" id="addr">2PZsuQo1iWr8MKUqbq4JQQ6DtmSnuaDYxrErMTt5w4dJ</p>
-<button type="button" class="btn" id="copy">Copy the address</button></li>
+<button type="button" class="btn" id="copyaddr">Copy the address</button></li>
 <li>When the app asks for the network, choose <b>Solana</b>. Some apps call it SOL or SPL.</li>
 <li>Before you send, check that the address starts with <b>2PZsuQ</b> and ends with <b>5w4dJ</b>.</li>
 <li>Send a screenshot to me on WhatsApp, and I start your film.</li>
@@ -188,6 +188,6 @@ $('msg').textContent=ok?'Copied.':'Please copy the text above by hand.'};
 kind();
 
 // copies the payment address, or selects it when the browser refuses
-document.getElementById('copy').onclick=async e=>{const a=document.getElementById('addr');try{await navigator.clipboard.writeText(a.textContent.trim());e.target.textContent='Copied';setTimeout(()=>e.target.textContent='Copy the address',2000)}catch{getSelection().selectAllChildren(a)}};
+document.getElementById('copyaddr').onclick=async e=>{const a=document.getElementById('addr');try{await navigator.clipboard.writeText(a.textContent.trim());e.target.textContent='Copied';setTimeout(()=>e.target.textContent='Copy the address',2000)}catch{getSelection().selectAllChildren(a)}};
 </script>
 </body></html>
